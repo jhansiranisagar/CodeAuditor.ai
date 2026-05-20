@@ -1,5 +1,5 @@
 # CodeAuditor.ai
-### Developed by B.RAMADEVI
+
 
 An AI-powered Code Review Agent built with FastAPI and Llama 3.3. This tool simulates code execution and provides expert logic audits for Java and Python.
 
